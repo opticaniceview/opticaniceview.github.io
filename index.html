@@ -276,6 +276,40 @@ footer.band{background:linear-gradient(180deg,#141416,#050505);border-top:1px so
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in-view{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.marquee .track{animation:none}}
+
+/* === Firma de color (azul del logo) y profundidad === */
+:root{--mute:#9aa2b1;--blue:#1e8bff;--blue-2:#6fb3ff;--graphite:#080b11}
+.shead p,.mute{color:var(--mute)}
+#probador,#lentes,#resenas,#visitanos{background:radial-gradient(80% 60% at 50% 0%,rgba(30,139,255,.07),transparent 70%),linear-gradient(180deg,#06080c,var(--graphite) 50%,#06080c)}
+.badge{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 0 1px rgba(111,179,255,.28),0 0 26px rgba(30,139,255,.16),0 10px 30px rgba(0,0,0,.6)}
+.badge svg{color:#cfe2ff}
+.icons .badge svg{color:#d6e8ff}
+.ecard .n{background:linear-gradient(180deg,#ffffff 10%,var(--blue-2) 60%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass.lit::before{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(111,179,255,.45) 35%,rgba(255,255,255,.06) 60%,rgba(200,220,255,.7))}
+.btn.chrome:hover{filter:brightness(1.06);box-shadow:inset 0 1px 0 #fff,0 6px 20px rgba(0,0,0,.6),0 0 26px rgba(30,139,255,.45)}
+.btn.ghost:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 0 0 1px rgba(111,179,255,.55),0 0 20px rgba(30,139,255,.25)}
+nav a.on{box-shadow:0 0 18px rgba(30,139,255,.35)}
+.extras span::before,.chips span.on::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--blue);margin-right:10px;vertical-align:middle;box-shadow:0 0 8px var(--blue)}
+.path span{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 0 1px rgba(111,179,255,.3)}
+.path::before{background:linear-gradient(90deg,rgba(30,139,255,.1),rgba(111,179,255,.7),rgba(30,139,255,.1))}
+.stars{color:#cfe2ff}
+.stars svg{filter:drop-shadow(0 0 10px rgba(30,139,255,.55))}
+.faq details[open]{box-shadow:0 0 0 1px rgba(111,179,255,.35),0 0 30px rgba(30,139,255,.12)}
+.sep{background:linear-gradient(90deg,transparent,rgba(111,179,255,.3),transparent)}
+.float:hover{box-shadow:inset 0 1px 0 #fff,0 10px 28px rgba(0,0,0,.7),0 0 26px rgba(30,139,255,.5)}
+/* fotos de monturas: fondo gris piedra uniforme */
+.pcard .ph{background:linear-gradient(160deg,#d3d6dc 0%,#a7acb5 100%)}
+.pcard .ph img{mix-blend-mode:multiply;filter:contrast(1.06) saturate(.95)}
+
+/* dorado: solo detalles finos */
+:root{--gold:linear-gradient(180deg,#f6e3a8 0%,#d4ac5a 55%,#9c7a34 100%);--gold-1:#d4ac5a}
+.shead h2::after{content:"";display:block;width:44px;height:2px;margin:18px auto 0;background:var(--gold);border-radius:2px;box-shadow:0 0 10px rgba(212,172,90,.35)}
+.ecard .n{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stars{color:var(--gold-1)}
+.stars svg{filter:drop-shadow(0 0 10px rgba(212,172,90,.45))}
+.marquee .gold{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:400}
+.hero .kicker{color:#d9c08a}
+.path div:last-child span{background:var(--gold);color:#1a1408}
 </style>
 </head>
 <body>
@@ -317,7 +351,7 @@ footer.band{background:linear-gradient(180deg,#141416,#050505);border-top:1px so
     </div></div>
   </div>
 
-  <div class="marquee" aria-label="Lo que encuentras en Nice View"><div class="track"><span>Gucci</span><span>Progresivos</span><span>Transitions®</span><span>Fotogrey</span><span>Antirreflejo</span><span>Filtro de luz azul</span><span>Lentes de contacto</span><span>Monturas de diseño</span><span>Examen visual</span><span aria-hidden="true">Gucci</span><span aria-hidden="true">Progresivos</span><span aria-hidden="true">Transitions®</span><span aria-hidden="true">Fotogrey</span><span aria-hidden="true">Antirreflejo</span><span aria-hidden="true">Filtro de luz azul</span><span aria-hidden="true">Lentes de contacto</span><span aria-hidden="true">Monturas de diseño</span><span aria-hidden="true">Examen visual</span></div></div>
+  <div class="marquee" aria-label="Lo que encuentras en Nice View"><div class="track"><span class="gold">Gucci</span><span>Progresivos</span><span>Transitions®</span><span>Fotogrey</span><span>Antirreflejo</span><span>Filtro de luz azul</span><span>Lentes de contacto</span><span>Monturas de diseño</span><span>Examen visual</span><span class="gold" aria-hidden="true">Gucci</span><span aria-hidden="true">Progresivos</span><span aria-hidden="true">Transitions®</span><span aria-hidden="true">Fotogrey</span><span aria-hidden="true">Antirreflejo</span><span aria-hidden="true">Filtro de luz azul</span><span aria-hidden="true">Lentes de contacto</span><span aria-hidden="true">Monturas de diseño</span><span aria-hidden="true">Examen visual</span></div></div>
 
   <section class="band" id="coleccion">
     <div class="in">
@@ -405,7 +439,7 @@ footer.band{background:linear-gradient(180deg,#141416,#050505);border-top:1px so
         <article class="glass lit fcard rv">
           <figure class="lensfig"><img src="img/lente-progresivo.webp" width="653" height="453" loading="lazy" alt="Lente progresivo: lejos arriba, intermedio en el centro y cerca abajo"><span class="zl" style="top:21%">Lejos</span><span class="zl" style="top:50%">Intermedio</span><span class="zl" style="top:79%">Cerca</span></figure>
           <h3 class="metal">Progresivo</h3><p>Lejos, intermedio y cerca en un solo lente, sin línea visible.</p>
-          <a class="btn chrome" href="https://wa.me/18498068834?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20lentes%20progresivos" target="_blank" rel="noopener">Preguntar</a>
+          <a class="btn ghost" href="https://wa.me/18498068834?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20lentes%20progresivos" target="_blank" rel="noopener">Preguntar</a>
         </article>
         <article class="glass fcard rv">
           <figure class="lensfig"><img src="img/lente-bifocal.webp" width="653" height="453" loading="lazy" alt="Lente bifocal: lejos arriba y una ventana para leer abajo"><span class="zl" style="top:21%">Lejos</span><span class="zl" style="top:79%">Cerca</span></figure>
@@ -445,7 +479,7 @@ footer.band{background:linear-gradient(180deg,#141416,#050505);border-top:1px so
       </div>
       <div class="strip" style="margin-top:clamp(56px,7vw,88px)">
         <b>¿Tienes una empresa? Llevamos la óptica a tu equipo.</b>
-        <a class="btn chrome" href="https://wa.me/18498068834?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20operativo%20visual%20para%20mi%20empresa" target="_blank" rel="noopener">Pedir un operativo</a>
+        <a class="btn ghost" href="https://wa.me/18498068834?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20operativo%20visual%20para%20mi%20empresa" target="_blank" rel="noopener">Pedir un operativo</a>
       </div>
     </div>
   </section>
@@ -490,7 +524,7 @@ footer.band{background:linear-gradient(180deg,#141416,#050505);border-top:1px so
         <div class="glass vcard"><small>Sábados</small><b>9:00 a.m. – 12:00 m.</b><span class="note">Solo con cita previa. Domingos cerrado.</span></div>
         <div class="mapwrap"><div class="glass mapcard">
           <div><h3 class="metal">Local #159</h3><p>Frente a la 3ra puerta de la UASD, cerca del Metro Amín Abel.</p><p style="margin-top:14px">Lunes a viernes 9–12 y 2–5:30 · Sábados con cita</p></div>
-          <div class="ctas"><a class="btn chrome" href="https://www.google.com/maps/search/?api=1&query=%C3%93ptica+Nice+View%2C+Av.+Dr.+Bernardo+Correa+y+Cidr%C3%B3n%2C+Santo+Domingo" target="_blank" rel="noopener">Cómo llegar</a></div>
+          <div class="ctas"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%C3%93ptica+Nice+View%2C+Av.+Dr.+Bernardo+Correa+y+Cidr%C3%B3n%2C+Santo+Domingo" target="_blank" rel="noopener">Cómo llegar</a></div>
         </div>
         <div class="glass gmapbox">
           <iframe class="gmap" title="Mapa de Óptica Nice View" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%C3%93ptica+Nice+View,+Av.+Dr.+Bernardo+Correa+y+Cidr%C3%B3n,+Santo+Domingo&z=17&output=embed"></iframe>
