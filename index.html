@@ -326,6 +326,17 @@ nav a.on{background:var(--lblue);color:#fff}
 .extras span::before,.chips span.on::before{background:#d4ac5a}
 footer.band{border-top:1px solid rgba(212,172,90,.35)}
 .hero{border-bottom:1px solid rgba(212,172,90,.3)}
+.photos.cat{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ccard{padding:12px 12px 18px;display:flex;flex-direction:column;gap:10px;transition:transform .35s}
+.ccard:hover{transform:translateY(-3px)}
+.ccard .ph{border-radius:10px;overflow:hidden;aspect-ratio:1;background:#eceaf0}
+.ccard .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ccard:hover .ph img{transform:scale(1.04)}
+.ccard h3{font-size:1.25rem;padding:0 6px}
+.ccard p{color:var(--mute);font-size:.86rem;padding:0 6px}
+.photos.cat .pcard.cta{padding:clamp(18px,2vw,24px)}
+@media (max-width:900px){.photos.cat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.photos.cat{gap:10px}.ccard{padding:8px 8px 12px}.ccard h3{font-size:1.02rem;padding:0 2px}.ccard p{font-size:.78rem;padding:0 2px}.photos.cat .pcard.cta h3{font-size:1.5rem}}
 </style>
 </head>
 <body>
@@ -374,12 +385,20 @@ footer.band{border-top:1px solid rgba(212,172,90,.35)}
       <div class="shead">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="9" width="8" height="6" rx="2"/><rect x="13.5" y="9" width="8" height="6" rx="2"/><path d="M10.5 11h3"/></svg></span>
         <h2 class="metal">Colección</h2>
-        <p>Monturas de diseño seleccionadas, incluida Guess. Ven a probártelas en la óptica.</p>
+        <p>Algunas de las monturas Guess que tenemos en la óptica. Ven a probártelas.</p>
       </div>
-      <div class="photos">
-        <article class="glass lit pcard rv"><div class="ph"><img src="img/montura-1.jpg" alt="Montura negra tipo ojo de gato" loading="lazy"></div><h3>Ojo de gato</h3><p>Negra con varillas doradas y lente fotocromático.</p></article>
-        <article class="glass pcard rv"><div class="ph"><img src="img/montura-2.jpg" alt="Montura metálica rosada" loading="lazy"></div><h3>Metal rosé</h3><p>Ligera, delicada y femenina.</p></article>
-        <article class="glass pcard rv"><div class="ph"><img src="img/montura-3.jpg" alt="Montura de acetato color miel" loading="lazy"></div><h3>Acetato miel</h3><p>Ojo de gato en carey translúcido.</p></article>
+      <div class="photos cat">
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/club-carey-rosa.webp" alt="Montura Guess club carey rosa" loading="lazy" width="800" height="800"></div><h3>Club carey rosa</h3><p>Ceja en carey rosado con aro metálico rosé.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/aviador-dorado.webp" alt="Montura Guess aviador dorado" loading="lazy" width="800" height="800"></div><h3>Aviador dorado</h3><p>Doble puente en acero inoxidable con varillas negras.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/ojo-de-gato-verde.webp" alt="Montura Guess ojo de gato verde" loading="lazy" width="800" height="800"></div><h3>Ojo de gato verde</h3><p>Acetato carey verde con varillas doradas.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/al-aire-plateada.webp" alt="Montura Guess al aire plateada" loading="lazy" width="800" height="800"></div><h3>Al aire plateada</h3><p>Sin aro, con detalles plateados y varillas negras.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/rojo-cristal.webp" alt="Montura Guess rojo cristal" loading="lazy" width="800" height="800"></div><h3>Rojo cristal</h3><p>Ojo de gato en acetato rojo translúcido.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/cuadrada-carey.webp" alt="Montura Guess cuadrada carey" loading="lazy" width="800" height="800"></div><h3>Cuadrada carey</h3><p>Guess Originals, acetato carey de líneas amplias.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/ojo-de-gato-rose.webp" alt="Montura Guess ojo de gato rosé" loading="lazy" width="800" height="800"></div><h3>Ojo de gato rosé</h3><p>Metal rosé con terminales blancos.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/rectangular-negra.webp" alt="Montura Guess rectangular negra" loading="lazy" width="800" height="800"></div><h3>Rectangular negra</h3><p>Acero inoxidable negro mate, clásica y ligera.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/carey-clasico.webp" alt="Montura Guess carey clásico" loading="lazy" width="800" height="800"></div><h3>Carey clásico</h3><p>Acetato carey oscuro con el monograma G en las varillas.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/metal-coral.webp" alt="Montura Guess metal coral" loading="lazy" width="800" height="800"></div><h3>Metal coral</h3><p>Dorada con acentos coral, en acero inoxidable.</p></article>
+        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/oval-rose.webp" alt="Montura Guess oval rosé" loading="lazy" width="800" height="800"></div><h3>Oval rosé</h3><p>Guess Originals, metal rosé con varillas blancas.</p></article>
         <a class="glass lit pcard cta" href="https://www.instagram.com/opticaniceview/" target="_blank" rel="noopener" style="text-decoration:none">
           <span class="ring"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span></span>
           <h3 class="metal">Ver toda la colección</h3><p class="mute">Nuevos modelos cada semana en @opticaniceview</p>
