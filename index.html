@@ -336,7 +336,18 @@ footer.band{border-top:1px solid rgba(212,172,90,.35)}
 .ccard p{color:var(--mute);font-size:.86rem;padding:0 6px}
 .photos.cat .pcard.cta{padding:clamp(18px,2vw,24px)}
 @media (max-width:900px){.photos.cat{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:460px){.photos.cat{gap:10px}.ccard{padding:8px 8px 12px}.ccard h3{font-size:1.02rem;padding:0 2px}.ccard p{font-size:.78rem;padding:0 2px}.photos.cat .pcard.cta h3{font-size:1.5rem}}
+@media (max-width:460px){.photos.cat{gap:10px}.ccard{padding:8px 8px 12px}.ccard h3{font-size:1.02rem;padding:0 2px}.ccard p{font-size:.78rem;padding:0 2px}.photos.cat .pcard.cta h3{font-size:1.5rem}.photos.cat .pcard.cta .btn{padding:12px 14px;font-size:.66rem;letter-spacing:.12em;max-width:100%;white-space:normal;text-align:center}}
+.chips-col{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 clamp(18px,2.5vw,28px)}
+.chips-col button{font:500 .82rem/1 Montserrat,system-ui,sans-serif;letter-spacing:.04em;color:#cfd5df;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s}
+.chips-col button small{opacity:.6;margin-left:4px;font-size:.75em}
+.chips-col button:hover{border-color:rgba(212,172,90,.6)}
+.chips-col button.on{color:#fff;background:linear-gradient(180deg,#5cb0ff,#1e8bff 55%,#0d5fd1);border-color:transparent;box-shadow:0 6px 20px rgba(30,139,255,.3)}
+.photos.cat .pcard.cta{order:99}
+.ccard[hidden]{display:none}
+.ccard .ph{position:relative}
+.tagsol{position:absolute;left:10px;top:10px;z-index:1;font:600 .66rem/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(5,13,28,.78);border:1px solid rgba(212,172,90,.55);padding:6px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+.vermas{display:flex;justify-content:center;margin-top:clamp(18px,2.5vw,28px)}
+.vermas[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -385,26 +396,58 @@ footer.band{border-top:1px solid rgba(212,172,90,.35)}
       <div class="shead">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="9" width="8" height="6" rx="2"/><rect x="13.5" y="9" width="8" height="6" rx="2"/><path d="M10.5 11h3"/></svg></span>
         <h2 class="metal">Colección</h2>
-        <p>Algunas de las monturas Guess que tenemos en la óptica. Ven a probártelas.</p>
+        <p>Monturas Guess, Boreal, más estilos y gafas de sol polarizadas. Ven a probártelas en la óptica.</p>
       </div>
-      <div class="photos cat">
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/club-carey-rosa.webp" alt="Montura Guess club carey rosa" loading="lazy" width="800" height="800"></div><h3>Club carey rosa</h3><p>Ceja en carey rosado con aro metálico rosé.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/aviador-dorado.webp" alt="Montura Guess aviador dorado" loading="lazy" width="800" height="800"></div><h3>Aviador dorado</h3><p>Doble puente en acero inoxidable con varillas negras.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/ojo-de-gato-verde.webp" alt="Montura Guess ojo de gato verde" loading="lazy" width="800" height="800"></div><h3>Ojo de gato verde</h3><p>Acetato carey verde con varillas doradas.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/al-aire-plateada.webp" alt="Montura Guess al aire plateada" loading="lazy" width="800" height="800"></div><h3>Al aire plateada</h3><p>Sin aro, con detalles plateados y varillas negras.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/rojo-cristal.webp" alt="Montura Guess rojo cristal" loading="lazy" width="800" height="800"></div><h3>Rojo cristal</h3><p>Ojo de gato en acetato rojo translúcido.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/cuadrada-carey.webp" alt="Montura Guess cuadrada carey" loading="lazy" width="800" height="800"></div><h3>Cuadrada carey</h3><p>Guess Originals, acetato carey de líneas amplias.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/ojo-de-gato-rose.webp" alt="Montura Guess ojo de gato rosé" loading="lazy" width="800" height="800"></div><h3>Ojo de gato rosé</h3><p>Metal rosé con terminales blancos.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/rectangular-negra.webp" alt="Montura Guess rectangular negra" loading="lazy" width="800" height="800"></div><h3>Rectangular negra</h3><p>Acero inoxidable negro mate, clásica y ligera.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/carey-clasico.webp" alt="Montura Guess carey clásico" loading="lazy" width="800" height="800"></div><h3>Carey clásico</h3><p>Acetato carey oscuro con el monograma G en las varillas.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/metal-coral.webp" alt="Montura Guess metal coral" loading="lazy" width="800" height="800"></div><h3>Metal coral</h3><p>Dorada con acentos coral, en acero inoxidable.</p></article>
-        <article class="glass ccard rv"><div class="ph"><img src="img/coleccion/oval-rose.webp" alt="Montura Guess oval rosé" loading="lazy" width="800" height="800"></div><h3>Oval rosé</h3><p>Guess Originals, metal rosé con varillas blancas.</p></article>
+      <div class="chips-col" role="tablist" aria-label="Filtrar colección"><button class="on" data-f="todas">Todas <small>41</small></button><button data-f="guess">Guess <small>11</small></button><button data-f="boreal">Boreal <small>3</small></button><button data-f="sol">Gafas de sol <small>9</small></button><button data-f="otras">Más estilos <small>18</small></button></div>
+      <div class="photos cat" id="catGrid">
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/club-carey-rosa.webp" alt="Montura Guess club carey rosa" loading="lazy" width="800" height="800"></div><h3>Club carey rosa</h3><p>Ceja en carey rosado con aro metálico rosé.</p></article>
+        <article class="glass ccard rv" data-g="boreal"><div class="ph"><img src="img/coleccion/boreal-negra-dorada.webp" alt="Montura boreal negra y dorada" loading="lazy" width="800" height="800"></div><h3>Boreal negra y dorada</h3><p>Metal dorado con ceja negra y terminales crema.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/carey-ambar.webp" alt="Montura carey ámbar" loading="lazy" width="800" height="800"></div><h3>Carey ámbar</h3><p>Ojo de gato en carey ámbar con varillas nude.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-oval-carey.webp" alt="Gafas de sol polarizadas oval carey" loading="lazy" width="800" height="800"></div><h3>Oval carey</h3><p>Acetato carey con detalle dorado. Lente gris.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/aviador-dorado.webp" alt="Montura Guess aviador dorado" loading="lazy" width="800" height="800"></div><h3>Aviador dorado</h3><p>Doble puente en acero inoxidable con varillas negras.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-y-petroleo.webp" alt="Montura negra y petróleo" loading="lazy" width="800" height="800"></div><h3>Negra y petróleo</h3><p>Frente negro con interior y varillas verde petróleo.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/ojo-de-gato-verde.webp" alt="Montura Guess ojo de gato verde" loading="lazy" width="800" height="800"></div><h3>Ojo de gato verde</h3><p>Acetato carey verde con varillas doradas.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/azul-cristal.webp" alt="Montura azul cristal" loading="lazy" width="800" height="800"></div><h3>Azul cristal</h3><p>Ojo de gato en azul translúcido con detalle plateado.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/al-aire-plateada.webp" alt="Montura Guess al aire plateada" loading="lazy" width="800" height="800"></div><h3>Al aire plateada</h3><p>Sin aro, con detalles plateados y varillas negras.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-negra-carey.webp" alt="Gafas de sol polarizadas negra y carey" loading="lazy" width="800" height="800"></div><h3>Negra y carey</h3><p>Cuadrada negra con varillas carey. Lente gris.</p></article>
+        <article class="glass ccard rv" data-g="boreal"><div class="ph"><img src="img/coleccion/boreal-rosa.webp" alt="Montura boreal rosa" loading="lazy" width="800" height="800"></div><h3>Boreal rosa</h3><p>Metal rosé con ceja rosada calada.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/rojo-cristal.webp" alt="Montura Guess rojo cristal" loading="lazy" width="800" height="800"></div><h3>Rojo cristal</h3><p>Ojo de gato en acetato rojo translúcido.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/gris-cristal.webp" alt="Montura gris cristal" loading="lazy" width="800" height="800"></div><h3>Gris cristal</h3><p>Acetato gris translúcido con varillas metálicas.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/cuadrada-carey.webp" alt="Montura Guess cuadrada carey" loading="lazy" width="800" height="800"></div><h3>Cuadrada carey</h3><p>Guess Originals, acetato carey de líneas amplias.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-y-dorada-brillos.webp" alt="Montura negra y dorada" loading="lazy" width="800" height="800"></div><h3>Negra y dorada</h3><p>Metal negro y dorado con brillo en las varillas.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/ojo-de-gato-rose.webp" alt="Montura Guess ojo de gato rosé" loading="lazy" width="800" height="800"></div><h3>Ojo de gato rosé</h3><p>Metal rosé con terminales blancos.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-oval-negra.webp" alt="Gafas de sol polarizadas oval negra" loading="lazy" width="800" height="800"></div><h3>Oval negra</h3><p>Acetato negro con detalle dorado. Lente gris.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/rosa-nude.webp" alt="Montura rosa nude" loading="lazy" width="800" height="800"></div><h3>Rosa nude</h3><p>Acetato rosa nude de líneas amplias.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/rectangular-negra.webp" alt="Montura Guess rectangular negra" loading="lazy" width="800" height="800"></div><h3>Rectangular negra</h3><p>Acero inoxidable negro mate, clásica y ligera.</p></article>
+        <article class="glass ccard rv" data-g="boreal"><div class="ph"><img src="img/coleccion/boreal-ojo-de-gato-dorada.webp" alt="Montura boreal ojo de gato" loading="lazy" width="800" height="800"></div><h3>Boreal ojo de gato</h3><p>Dorada con puntas negras y varillas negras.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/carey-clasico.webp" alt="Montura Guess carey clásico" loading="lazy" width="800" height="800"></div><h3>Carey clásico</h3><p>Acetato carey oscuro con el monograma G en las varillas.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/lila-y-dorado.webp" alt="Montura lila y dorado" loading="lazy" width="800" height="800"></div><h3>Lila y dorado</h3><p>Metal lila con detalles dorados en las varillas.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-cristal-carey.webp" alt="Gafas de sol polarizadas cristal y carey" loading="lazy" width="800" height="800"></div><h3>Cristal y carey</h3><p>Frente transparente y varillas carey. Lente verde.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/metal-coral.webp" alt="Montura Guess metal coral" loading="lazy" width="800" height="800"></div><h3>Metal coral</h3><p>Dorada con acentos coral, en acero inoxidable.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-detalle-dorado.webp" alt="Montura negra con dorado" loading="lazy" width="800" height="800"></div><h3>Negra con dorado</h3><p>Acetato negro grueso con detalles dorados.</p></article>
+        <article class="glass ccard rv" data-g="guess"><div class="ph"><img src="img/coleccion/oval-rose.webp" alt="Montura Guess oval rosé" loading="lazy" width="800" height="800"></div><h3>Oval rosé</h3><p>Guess Originals, metal rosé con varillas blancas.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/ojo-de-gato-vino.webp" alt="Montura ojo de gato vino" loading="lazy" width="800" height="800"></div><h3>Ojo de gato vino</h3><p>Acetato vino con puente metálico dorado.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/cristal-transparente.webp" alt="Montura cristal transparente" loading="lazy" width="800" height="800"></div><h3>Cristal transparente</h3><p>Acetato transparente con varillas plateadas.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-carey-verde.webp" alt="Gafas de sol polarizadas carey y verde" loading="lazy" width="800" height="800"></div><h3>Carey y verde</h3><p>Redonda en carey con varillas verdes. Lente marrón.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/rosa-y-dorado.webp" alt="Montura rosa y dorado" loading="lazy" width="800" height="800"></div><h3>Rosa y dorado</h3><p>Metal rosa con dorado y brillo en las varillas.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-clasica.webp" alt="Montura negra clásica" loading="lazy" width="800" height="800"></div><h3>Negra clásica</h3><p>Acetato negro con varillas plateadas.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/ojo-de-gato-negra.webp" alt="Montura ojo de gato negra" loading="lazy" width="800" height="800"></div><h3>Ojo de gato negra</h3><p>Acetato negro brillante con detalle rosé.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/carey-amarillo.webp" alt="Montura carey amarillo" loading="lazy" width="800" height="800"></div><h3>Carey amarillo</h3><p>Aro en carey amarillo sobre metal dorado.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-verde-cristal.webp" alt="Gafas de sol polarizadas verde cristal" loading="lazy" width="800" height="800"></div><h3>Verde cristal</h3><p>Verde translúcido con varillas doradas. Lente marrón.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-y-rose.webp" alt="Montura negra y rosé" loading="lazy" width="800" height="800"></div><h3>Negra y rosé</h3><p>Metal negro con rosé y varillas negras.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-negra-dorada.webp" alt="Gafas de sol polarizadas negra y dorada" loading="lazy" width="800" height="800"></div><h3>Negra y dorada</h3><p>Acetato negro con varillas doradas. Lente gris.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/negra-mate.webp" alt="Montura negra mate" loading="lazy" width="800" height="800"></div><h3>Negra mate</h3><p>Rectangular en negro mate, ligera.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/rose-con-rosa.webp" alt="Montura rosé con rosa" loading="lazy" width="800" height="800"></div><h3>Rosé con rosa</h3><p>Metal rosé de doble línea con esquinas rosadas.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-crema.webp" alt="Gafas de sol polarizadas crema" loading="lazy" width="800" height="800"></div><h3>Crema</h3><p>Cuadrada en acetato crema con varillas negras. Lente gris.</p></article>
+        <article class="glass ccard rv" data-g="sol"><div class="ph"><span class="tagsol">Sol polarizado</span><img src="img/coleccion/sol-carey-azul.webp" alt="Gafas de sol polarizadas carey y azul" loading="lazy" width="800" height="800"></div><h3>Carey y azul</h3><p>Redonda en carey con varillas azules. Lente azul.</p></article>
+        <article class="glass ccard rv" data-g="otras"><div class="ph"><img src="img/coleccion/rosa-palo.webp" alt="Montura rosa palo" loading="lazy" width="800" height="800"></div><h3>Rosa palo</h3><p>Metal rosa con varillas transparentes rosadas.</p></article>
         <a class="glass lit pcard cta" href="https://www.instagram.com/opticaniceview/" target="_blank" rel="noopener" style="text-decoration:none">
           <span class="ring"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span></span>
           <h3 class="metal">Ver toda la colección</h3><p class="mute">Nuevos modelos cada semana en @opticaniceview</p>
           <span class="btn ghost">Abrir Instagram</span>
         </a>
       </div>
+      <div class="vermas"><button class="btn ghost" id="verMas">Ver las 41 monturas</button></div>
     </div>
   </section>
 
@@ -598,5 +641,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 els.forEach(e=>io.observe(e));})();
 </script>
 
+<script>(function(){const g=document.getElementById('catGrid');if(!g)return;const cs=[...g.querySelectorAll('.ccard')],bs=[...document.querySelectorAll('.chips-col button')],vm=document.getElementById('verMas');let f='todas',open=false;
+function ap(){let i=0;cs.forEach(c=>{const m=f==='todas'||c.dataset.g===f;const sh=m&&(f!=='todas'||open||i<11);if(m)i++;c.hidden=!sh;if(sh)c.classList.add('in-view');});vm.parentNode.hidden=!(f==='todas'&&!open);bs.forEach(b=>{b.classList.toggle('on',b.dataset.f===f);b.setAttribute('aria-selected',b.dataset.f===f)});}
+bs.forEach(b=>b.addEventListener('click',()=>{f=b.dataset.f;ap();}));vm.addEventListener('click',()=>{open=true;ap();});
+cs.forEach((c,k)=>{if(k>=11)c.hidden=true});vm.parentNode.hidden=false;})();</script>
 </body>
 </html>
